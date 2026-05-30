@@ -11,7 +11,7 @@
 | **Points** | 1000 pts |
 | **Description** | *"can you find the online notes?"* |
 | **File Provided** | `sphinx.mem` (Windows memory dump, ~1 GB) |
-| **Flag Format** | `THEM{...}` |
+| **Flag Format** | `THEM?!CTF{...}` |
 
 > **Author Note:** *"this challenge is sloppable by ai agents, but it's good to learn what vol3 can do"*
 
