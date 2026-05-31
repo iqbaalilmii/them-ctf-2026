@@ -546,4 +546,3 @@ Database name `vQM3mhQH` ada di deskripsi tidak secara eksplisit, tapi tersimpan
 
 ---
 
-*Writeup oleh: iqbaalilmii — CTF THEM?! 2026*
