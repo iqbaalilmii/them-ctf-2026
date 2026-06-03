@@ -10,9 +10,8 @@
 
 Diberikan sebuah file gambar bernama `encode.png`. Tidak ada hint eksplisit mengenai tool yang digunakan. Berdasarkan komentar dari author (Vxmp) di Discord post-CTF, challenge ini di-solve menggunakan **SteganoGAN** — sebuah tool steganografi berbasis deep learning / GAN.
 
-> *"use SteganoGAN tool (it is rlly hard to use even for the author himself)"*  
-> *"i used python steganogan"*  
-> *"used default pretrained model 😭"*
+<img width="621" height="170" alt="image" src="https://github.com/user-attachments/assets/6ed854f4-d82f-4afe-bd27-6930a872e8f2" />
+
 
 Author sendiri mengakui bahwa tidak ada indikasi kuat ke tool yang benar, dan challenge ini tergolong **guessy**.
 
