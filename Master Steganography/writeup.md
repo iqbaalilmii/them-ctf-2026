@@ -72,18 +72,8 @@ Repository asli: [DAI-Lab/SteganoGAN](https://github.com/DAI-Lab/SteganoGAN)
 
 Repo original DAI-Lab mengunci dependency di PyTorch `1.0.0` dan Python 3.5–3.7. Di Python 3.13 modern, instalasi langsung gagal total karena incompatibility.
 
-### Kegagalan #2 — Menemukan Fork MisterCioffi
 
-Ditemukan fork [MisterCioffi/SteganoGAN](https://github.com/MisterCioffi/SteganoGAN) yang memiliki commit terbaru di `Stegano.ipynb` dengan pesan *"aggiustata loss di wasserstein"* (Italia: "memperbaiki Wasserstein loss"). Fork ini terlihat lebih aktif dan sudah melakukan beberapa patch kompatibilitas.
-
-```bash
-git clone https://github.com/MisterCioffi/SteganoGAN.git
-cd SteganoGAN
-python3 -m venv venv
-source venv/bin/activate
-```
-
-### Kegagalan #3 — `setup.py` Format Versi Rusak
+### Kegagalan #2 — `setup.py` Format Versi Rusak
 
 `pip install -e .` gagal karena format versi di `setup.py` tidak valid untuk `setuptools` modern:
 
@@ -105,7 +95,7 @@ code = re.sub(r'install_requires\s*=\s*\[.*?\]', clean_reqs, code, flags=re.DOTA
 pip install -e .  # Berhasil, ~19 menit karena download PyTorch + CUDA toolkit
 ```
 
-### Kegagalan #4 — `ERROR: 'Adam' object has no attribute 'defaults'`
+### Kegagalan #3 — `ERROR: 'Adam' object has no attribute 'defaults'`
 
 ```bash
 steganogan decode encode.png
@@ -130,7 +120,7 @@ torch.optim.Optimizer.__setstate__ = _safe
 torch.optim.Adam.__setstate__ = _safe
 ```
 
-### Kegagalan #5 — `Failed to find message` di Semua Model
+### Kegagalan #4 — `Failed to find message` di Semua Model
 
 Setelah error Adam teratasi, semua 3 model pre-trained (`dense`, `basic`, `residual`) mengembalikan:
 
@@ -145,7 +135,7 @@ Berbagai pendekatan dicoba:
 
 Sempat diduga model yang dipakai adalah custom trained, bukan pre-trained. Setelah dikonfirmasi ke author bahwa dia memakai **default pre-trained model**, dicurigai ada bug lain.
 
-### Kegagalan #6 — Root Cause: Breaking Change di `reedsolo` API
+### Kegagalan #5 — Root Cause: Breaking Change di `reedsolo` API
 
 Dilakukan investigasi pada `steganogan/utils.py`, ditemukan fungsi `bytearray_to_text`:
 
